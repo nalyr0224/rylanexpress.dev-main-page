@@ -1,12 +1,17 @@
 body {
     margin: 0;
+    padding: 0;
 }
 nav.navbar ul {
     list-style: none;
     display: flex;
+    margin: 0;
+    padding: 45px;
+    justify-content: center;
 }
 nav.navbar ul li :link{
-    margin-right: 5px;
+    margin-left: 15vw;
+    margin-right: 15vw;
     text-decoration: none;
     color: black;
 }
