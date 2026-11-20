@@ -25,7 +25,7 @@ nav.navbar ul li :visited {
     color: black;
 }
 #main-banner {
-    background: linear-gradient(to right, white, black);
+    background: linear-gradient(to right, darkgreen 0% 45%, green 100%);
     margin: 0;
     width: 100vw;
     position: sticky;
