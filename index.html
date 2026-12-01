@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lan = "en">
+<html lang = "en">
   <head>
     <title>Home</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Ink:wght@100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Bitcount+Ink:wght@100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap&family=Silkscreen:wght@400;700" rel="stylesheet">
     <link rel="manifest" href="manifest.json">
     <meta charset = "UTF-8">
     <link rel = "stylesheet" href = "style.css">
@@ -12,6 +12,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel = "stylesheet" href = "https://pyscript.net/releases/2026.7.3/core.css">
     <script type = "module" src = "https://pyscript.net/releases/2026.7.3/core.js"></script>
+    <script src = "python_and_js/welcome-box-run.js"></script>
   </head>
   <body>
     <header id = "main-banner">
@@ -23,6 +24,14 @@
         </ul>
       </nav>
     </header>
+    <main>
+      <div class = "announcement-box-container" id = "welcome-box-container">
+        <section class = "announcement-box">
+          <h1 class = "title">Welcome to My Website</h1>
+          <p class = "body-text">This is where I have some of my projects and stuff.</p>
+        </section>
+      </div>
+    </main>
     <script type = "py" src = "python_and_js/main.py"></script>
   </body>
 </html>

@@ -1,7 +1,12 @@
+:root {
+    --welcome-box-animation-length: 4s;
+}
+
 body {
     margin: 0;
     padding: 0;
 }
+
 nav.navbar ul {
     list-style: none;
     display: flex;
@@ -9,30 +14,105 @@ nav.navbar ul {
     padding: 45px;
     justify-content: center;
 }
-nav.navbar ul li :link{
+
+nav.navbar ul li :link,
+nav.navbar ul li :active,
+nav.navbar ul li :hover,
+nav.navbar ul li :visited {
     margin-left: 15vw;
     margin-right: 15vw;
     text-decoration: none;
     color: black;
 }
-nav.navbar ul li :active {
-    color: black;
-}
-nav.navbar ul li :hover {
-    color: black;
-}
-nav.navbar ul li :visited {
-    color: black;
-}
+
 #main-banner {
     background: linear-gradient(to right, darkgreen 0% 45%, green 100%);
     margin: 0;
     width: 100vw;
     position: sticky;
+    top: 0;
     font-family: "Source Code Pro", monospace;
     font-style: normal;
     font-optical-sizing: auto;
+    display: block; 
+    transform: translateY(-360px);
+    animation: websiteLoad 1s ease-in-out var(--welcome-box-animation-length) forwards;
 }
+
+@keyframes websiteLoad {
+    from {
+        transform: translateY(-360px);
+    }
+    to {
+        transform: translateY(0);
+    }
+}
+
 .current-page {
     text-decoration: underline;
+}
+
+
+.announcement-box-container {
+    position: fixed;
+    inset: 0; 
+    display: grid;
+    place-items: center;
+    pointer-events: none; 
+}
+
+#welcome-box-container.announcement-box-container {
+    animation: onLoadBox var(--welcome-box-animation-length) ease-in-out forwards;
+}
+
+.announcement-box {
+    border: 5px solid black;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 20px;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+}
+
+@keyframes onLoadBox {
+    0% {
+        opacity: 0;
+        scale: 0;
+    }
+    25% {
+        opacity: 1;
+        scale: 1;
+    }
+    75% {
+        opacity: 1;
+        scale: 1;
+    }
+    100% {
+        opacity: 0;
+        scale: 0;
+        visibility: hidden;
+    }
+}
+
+.title {
+    font-family: "Silkscreen", monospace;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.body-text {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+html.skip-intro body #main-banner {
+    transform: translateY(0);
+    animation: none;
+}
+html.skip-intro #welcome-box-container.announcement-box-container {
+    display: none;
+    animation: none;
 }
