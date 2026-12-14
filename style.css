@@ -10,17 +10,15 @@ body {
 nav.navbar ul {
     list-style: none;
     display: flex;
-    margin: 0;
     padding: 45px;
     justify-content: center;
+    margin: 0;
 }
 
 nav.navbar ul li :link,
 nav.navbar ul li :active,
 nav.navbar ul li :hover,
 nav.navbar ul li :visited {
-    margin-left: 15vw;
-    margin-right: 15vw;
     text-decoration: none;
     color: black;
 }
@@ -39,6 +37,18 @@ nav.navbar ul li :visited {
     animation: websiteLoad 1s ease-in-out var(--welcome-box-animation-length) forwards;
 }
 
+.nav-item {
+    border: 1px solid black;
+    border-radius: 15px;
+    padding: 15px 50px;
+    width: fit-content;
+    margin: 15px;
+}
+
+.nav-item-link {
+    margin: 0;
+}
+
 @keyframes websiteLoad {
     from {
         transform: translateY(-360px);
@@ -51,7 +61,6 @@ nav.navbar ul li :visited {
 .current-page {
     text-decoration: underline;
 }
-
 
 .announcement-box-container {
     position: fixed;
@@ -112,6 +121,7 @@ html.skip-intro body #main-banner {
     transform: translateY(0);
     animation: none;
 }
+
 html.skip-intro #welcome-box-container.announcement-box-container {
     display: none;
     animation: none;
