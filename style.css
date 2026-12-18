@@ -23,7 +23,7 @@ nav.navbar ul li :visited {
     color: black;
 }
 
-#main-banner {
+.main-banner {
     background: linear-gradient(to right, darkgreen 0% 45%, green 100%);
     margin: 0;
     width: 100vw;
@@ -33,6 +33,9 @@ nav.navbar ul li :visited {
     font-style: normal;
     font-optical-sizing: auto;
     display: block; 
+}
+
+#homepage-banner {
     transform: translateY(-360px);
     animation: websiteLoad 1s ease-in-out var(--welcome-box-animation-length) forwards;
 }
@@ -79,6 +82,7 @@ nav.navbar ul li :visited {
     inset: 0; 
     display: grid;
     place-items: center;
+    pointer-events: none;
 }
 
 .announcement-box {
@@ -138,7 +142,7 @@ nav.navbar ul li :visited {
     text-align: center;
 }
 
-html.skip-intro body #main-banner {
+html.skip-intro body #homepage-banner {
     transform: translateY(0);
     animation: none;
 }
