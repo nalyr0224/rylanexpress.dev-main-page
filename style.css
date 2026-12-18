@@ -143,7 +143,7 @@ html.skip-intro body #main-banner {
     animation: none;
 }
 
-html.skip-intro #welcome-box-container.announcement-box-container {
+html.skip-intro #welcome-box-container.animated-announcement-box-container {
     display: none;
     animation: none;
 }
